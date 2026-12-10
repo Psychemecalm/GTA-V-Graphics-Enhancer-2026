@@ -1,7 +1,7 @@
 # GTA V Graphics Enhancer
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/GTA-V-Graphics-Enhancer-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/GTA-V-Graphics-Enhancer-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 A lightweight preset manager that boosts lighting, textures, and weather realism in Grand Theft Auto V.
